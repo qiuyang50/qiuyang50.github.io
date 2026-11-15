@@ -9,7 +9,7 @@ In the list below, * denotes the corresponding author, and names underlined indi
 
 2026
 -
-[32] <ins>Wang, H.</ins> and **Yang, Q.**\*, 2026:Machine Learning Reveals Uneven Future Changes in Mesoscale Convective Systems across Tropical Oceans. Submitted. 
+[32] <ins>Wang, H.</ins> and **Yang, Q.**\*, 2026: Machine Learning Reveals Uneven Future Changes in Mesoscale Convective Systems across Tropical Oceans. Submitted. 
 
 [31] Du, Y.\*, ..., **Yang, Q.** et al., 2026: Recent Advances in Mesoscale Convective Systems in China. Submitted. 
 
