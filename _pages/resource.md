@@ -27,8 +27,8 @@ author_profile: true
 
 |    Name      |   Description | Download Link  |
 |--------------|---------------|----------------|
-|   The System for Atmospheric Modeling (SAM)  |    A cute model for idealized cloud-resolving simulation     | [Prof. Marat Khairoutdinov's page](http://rossby.msrc.sunysb.edu/~marat/SAM.html) |
-| Weather Research and Forecasting Model (WRF) | A widely used model for realistic cloud-resolving simulation | [NCAR WRF official website](https://www.mmm.ucar.edu/models/wrf)                  |           
+|   The System for Atmospheric Modeling (SAM)  |    A cute model for idealized cloud-resolving simulations     | [Prof. Marat Khairoutdinov's page](http://rossby.msrc.sunysb.edu/~marat/SAM.html) |
+| Weather Research and Forecasting Model (WRF) | A widely used model for realistic cloud-resolving simulations | [NCAR WRF official website](https://www.mmm.ucar.edu/models/wrf)                  |           
 
 
 
